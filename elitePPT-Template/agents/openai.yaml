@@ -1,0 +1,3 @@
+interface:
+  display_name: "elitePPT-Template"
+  short_description: "内置依利特模板背景与安全区，直接重排/新建幻灯片并修复溢出"

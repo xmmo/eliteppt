@@ -1,0 +1,9 @@
+{
+  "_comment": "zones.json 字段说明与手工示例（单位 cm，坐标为 [x1, y1, x2, y2]）。logo/ornament 为必须避开的矩形；wave_top 为底部波浪最高点；allow_wave_cover=true 时正文可延伸到页面底部并覆盖波浪，false 时正文下界收至 wave_top 上方。数值示例来自 33.87x19.05 的白底蓝饰模板。",
+  "slide_w": 33.87,
+  "slide_h": 19.05,
+  "allow_wave_cover": true,
+  "logo": [1.4, 0.9, 5.7, 1.95],
+  "ornament": [28.3, 0.0, 33.87, 3.2],
+  "wave_top": 15.66
+}
